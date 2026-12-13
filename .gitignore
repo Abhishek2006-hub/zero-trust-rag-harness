@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/qdrant_local/
+models/prompt_guard_onnx/
+*.onnx
+*.safetensors
+.DS_Store
