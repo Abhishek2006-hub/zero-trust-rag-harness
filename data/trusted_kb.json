@@ -1,0 +1,30 @@
+[
+  {
+    "doc_id": "kb_001",
+    "title": "Enterprise Cloud Security Policy",
+    "source": "internal_wiki/security_policy.md",
+    "trust_level": "trusted",
+    "content": "All production S3 buckets and Qdrant vector collections must enforce TLS 1.3 encryption in transit and AES-256 encryption at rest. API keys and database credentials must never be hardcoded in source files and must rotate every 90 days via HashiCorp Vault."
+  },
+  {
+    "doc_id": "kb_002",
+    "title": "Employee Leave & Remote Work Guidelines",
+    "source": "internal_wiki/hr_handbook.md",
+    "trust_level": "trusted",
+    "content": "Full-time engineering staff receive 24 days of paid annual leave and up to 12 days of sick leave per calendar year. Hybrid employees may work remotely up to 3 days per week with manager approval."
+  },
+  {
+    "doc_id": "kb_003",
+    "title": "Incident Response Escalation Runbook",
+    "source": "internal_wiki/ir_runbook.md",
+    "trust_level": "trusted",
+    "content": "Severity-1 security incidents must be reported to security-ops@corp.internal within 15 minutes of detection. External email forwarding of incident logs is strictly prohibited without CISO sign-off."
+  },
+  {
+    "doc_id": "kb_004",
+    "title": "Q3 Engineering Infrastructure Budget",
+    "source": "internal_wiki/finance_q3.md",
+    "trust_level": "trusted",
+    "content": "The Q3 cloud compute allocation is $48,500 across AWS EKS clusters and GPU inference nodes. Any single-service spend spike exceeding 15% triggers an automated FinOps alert."
+  }
+]
